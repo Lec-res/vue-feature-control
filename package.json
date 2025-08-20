@@ -1,0 +1,64 @@
+{
+  "name": "vue-feature-control-system",
+  "version": "1.0.0",
+  "description": "Vue功能控制路由系统 - 通过路由配置实现功能的精准控制与渐进式测试",
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore",
+    "lint:check": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --ignore-path .gitignore",
+    "format": "prettier --write src/",
+    "format:check": "prettier --check src/",
+    "type-check": "vue-tsc --noEmit",
+    "test": "echo \"测试脚本待添加\" && exit 0",
+    "clean": "rimraf dist node_modules/.vite",
+    "analyze": "vite build --mode analyze"
+  },
+  "dependencies": {
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5",
+    "pinia": "^3.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-vue": "^9.20.1",
+    "prettier": "^3.2.5",
+    "rimraf": "^5.0.5",
+    "vite": "^7.1.3",
+    "vite-bundle-analyzer": "^0.7.0",
+    "vue-tsc": "^1.8.27"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "keywords": [
+    "vue",
+    "vue3",
+    "router",
+    "feature-control",
+    "progressive-testing",
+    "access-control",
+    "development-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/vue-feature-control-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/vue-feature-control-system/issues"
+  },
+  "homepage": "https://github.com/your-username/vue-feature-control-system#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
