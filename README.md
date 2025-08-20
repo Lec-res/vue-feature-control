@@ -1,5 +1,6 @@
 # vue-feature-control
 
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
@@ -33,3 +34,6 @@ npm run build
 ```sh
 npm run lint
 ```
+
+All project is AI-generated now and will be improved in the future(maybe?).
+
